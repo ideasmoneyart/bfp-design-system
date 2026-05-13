@@ -1,0 +1,40 @@
+{
+  "typography": {
+    "fontFamily": {
+      "print-headline": {
+        "value": "Conduit ITC Std Bold",
+        "description": "Print only — NOT web-safe"
+      },
+      "print-body": {
+        "value": "Conduit ITC Std Light",
+        "description": "Print body on white. Use Medium weight on colored backgrounds."
+      },
+      "web": {
+        "value": "'Helvetica Neue', Helvetica, Arial, sans-serif",
+        "description": "Web substitute for Conduit ITC"
+      }
+    },
+    "fontWeight": {
+      "bold": { "value": 700, "maps-to": "Conduit ITC Std Bold" },
+      "medium": { "value": 500, "maps-to": "Conduit ITC Std Medium" },
+      "light": { "value": 300, "maps-to": "Conduit ITC Std Light" }
+    },
+    "scale": {
+      "ratio": 1.618,
+      "note": "Brand guide uses golden ratio: headline ÷ 1.61 = subhead ÷ 1.61 = body",
+      "h1": { "value": "2.618rem", "px": "~42px" },
+      "h2": { "value": "1.618rem", "px": "~26px" },
+      "body": { "value": "1rem", "px": "16px" },
+      "small": { "value": "0.875rem", "px": "14px" }
+    },
+    "lineHeight": {
+      "tight": { "value": 1.2, "usage": "Headlines" },
+      "normal": { "value": 1.5, "usage": "Body text" },
+      "loose": { "value": 1.75, "usage": "Long-form reading" }
+    },
+    "rules": {
+      "italic": "Use sparingly. NEVER set italic in all-caps.",
+      "body-on-color": "Use medium weight (not light) when body text sits on a colored background."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+/* ==========================================================================
+   Benjamin Franklin Plumbing — Color Tokens
+   Source: BFP 2024 Brand Identity Guide
+   ========================================================================== */
+
+:root {
+  /* ---- Primary Brand Colors ---- */
+  --bfp-blue:             #0067A6;  /* Pantone 301 | CMYK 100/43/0/8 | RGB 0/103/166 */
+  --bfp-gold:             #EAB010;  /* Pantone 124 | CMYK 0/27/100/8 | RGB 234/176/16 */
+
+  /* ---- Extended Blue Palette (from approved gradient background) ---- */
+  --bfp-blue-dark:        #0E4C80;  /* CMYK 99/76/25/9 | RGB 14/76/128 — gradient edges */
+  --bfp-blue-mid:         #1174B8;  /* CMYK 86/50/1/1  | RGB 17/116/184 — gradient center */
+
+  /* ---- Neutrals ---- */
+  --bfp-white:            #FFFFFF;
+  --bfp-black:            #000000;
+
+  /* ---- Semantic / Usage ---- */
+  --bfp-text-on-light:    #0067A6;  /* Blue headlines on white */
+  --bfp-text-on-dark:     #FFFFFF;  /* White text on blue backgrounds */
+  --bfp-accent-on-dark:   #EAB010;  /* Gold accents/subheads on blue backgrounds */
+  --bfp-cta-bg:           #EAB010;  /* Gold CTA buttons */
+  --bfp-cta-text:         #0067A6;  /* Blue text on gold buttons */
+
+  /* ---- Vehicle Wrap (for reference only) ---- */
+  /* Standard pigmented base: 3M Intense Blue 301 C */
+}
+
+/* ==========================================================================
+   Background Utilities
+   ========================================================================== */
+
+.bg-bfp-blue       { background-color: var(--bfp-blue); }
+.bg-bfp-gold       { background-color: var(--bfp-gold); }
+.bg-bfp-blue-dark  { background-color: var(--bfp-blue-dark); }
+.bg-bfp-white      { background-color: var(--bfp-white); }
+
+/* Approved gradient background (from brand guide) */
+.bg-bfp-gradient {
+  background: radial-gradient(
+    ellipse at 40% 60%,
+    var(--bfp-blue-mid) 0%,
+    var(--bfp-blue) 40%,
+    var(--bfp-blue-dark) 100%
+  );
+}
+
+/* ==========================================================================
+   Text Color Utilities
+   ========================================================================== */
+
+.text-bfp-blue  { color: var(--bfp-blue); }
+.text-bfp-gold  { color: var(--bfp-gold); }
+.text-bfp-white { color: var(--bfp-white); }
+.text-bfp-dark  { color: var(--bfp-blue-dark); }

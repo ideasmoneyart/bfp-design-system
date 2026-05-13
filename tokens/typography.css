@@ -1,0 +1,88 @@
+/* ==========================================================================
+   Benjamin Franklin Plumbing — Typography Tokens
+   Source: BFP 2024 Brand Identity Guide
+   ========================================================================== */
+
+:root {
+  /* ---- Font Families ----
+     Print: Conduit ITC (Bold, Medium, Light)
+     Web:   Helvetica family (Conduit ITC is NOT web-safe)
+     -------------------------------------------------------- */
+  --bfp-font-headline:    'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --bfp-font-body:        'Helvetica Neue', Helvetica, Arial, sans-serif;
+
+  /* ---- Font Weights ---- */
+  --bfp-weight-bold:      700;   /* Headlines (maps to Conduit ITC Std Bold in print) */
+  --bfp-weight-medium:    500;   /* Body on colored backgrounds (maps to Conduit ITC Std Medium) */
+  --bfp-weight-light:     300;   /* Body on white backgrounds (maps to Conduit ITC Std Light) */
+
+  /* ---- Type Scale (Golden Ratio: 1.618) ----
+     Brand guide specifies: Headline ÷ 1.61 = Subhead ÷ 1.61 = Body
+     Base: 16px body → 25.9px subhead → 41.8px headline
+     -------------------------------------------------------- */
+  --bfp-size-h1:          2.618rem;  /* ~41.9px — Primary headline */
+  --bfp-size-h2:          1.618rem;  /* ~25.9px — Subheadline */
+  --bfp-size-body:        1rem;      /* 16px — Paragraph text */
+  --bfp-size-small:       0.875rem;  /* 14px — Captions, legal */
+
+  /* ---- Line Heights ---- */
+  --bfp-leading-tight:    1.2;   /* Headlines */
+  --bfp-leading-normal:   1.5;   /* Body text */
+  --bfp-leading-loose:    1.75;  /* Long-form reading */
+
+  /* ---- Letter Spacing ---- */
+  --bfp-tracking-tight:   -0.01em;  /* Headlines */
+  --bfp-tracking-normal:  0;        /* Body */
+  --bfp-tracking-wide:    0.05em;   /* ALL-CAPS labels, tagline */
+}
+
+/* ==========================================================================
+   Typography Classes
+   ========================================================================== */
+
+/* Headlines — BFP Blue, bold */
+.bfp-h1 {
+  font-family: var(--bfp-font-headline);
+  font-weight: var(--bfp-weight-bold);
+  font-size: var(--bfp-size-h1);
+  line-height: var(--bfp-leading-tight);
+  letter-spacing: var(--bfp-tracking-tight);
+  color: var(--bfp-blue, #0067A6);
+}
+
+/* Subheadlines — Gold on blue backgrounds, Blue on white */
+.bfp-h2 {
+  font-family: var(--bfp-font-headline);
+  font-weight: var(--bfp-weight-bold);
+  font-size: var(--bfp-size-h2);
+  line-height: var(--bfp-leading-tight);
+  color: var(--bfp-gold, #EAB010);
+}
+
+/* Body — Light weight on white, Medium weight on colored backgrounds */
+.bfp-body {
+  font-family: var(--bfp-font-body);
+  font-weight: var(--bfp-weight-light);
+  font-size: var(--bfp-size-body);
+  line-height: var(--bfp-leading-normal);
+}
+
+.bfp-body--on-color {
+  font-weight: var(--bfp-weight-medium);
+}
+
+/* Small / Legal text */
+.bfp-small {
+  font-family: var(--bfp-font-body);
+  font-weight: var(--bfp-weight-light);
+  font-size: var(--bfp-size-small);
+  line-height: var(--bfp-leading-normal);
+}
+
+/* ==========================================================================
+   Print Typography Reference (DO NOT use on web — for designer handoff only)
+   
+   Headline:  Conduit ITC Std Bold
+   Body:      Conduit ITC Std Light (white bg) / Medium (colored bg)
+   Italic:    Use sparingly. NEVER set italic in all-caps.
+   ========================================================================== */
